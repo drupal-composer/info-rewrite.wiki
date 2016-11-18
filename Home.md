@@ -1,4 +1,4 @@
 # Prior art :)
 
-- https://github.com/drupal-composer/drupal-project/pull/167 DrupalProject\\composer\\ScriptHandler::generateInfoMetadata
-- 
+* [DrupalProject\\composer\\ScriptHandler::generateInfoMetadata](https://github.com/drupal-composer/drupal-project/pull/167)
+* [Ocramius/PackageVersions](https://github.com/Ocramius/PackageVersions)
